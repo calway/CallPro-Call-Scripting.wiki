@@ -3,5 +3,6 @@ In deze repository verzamelen we handige voorbeelden voor het maken van belscrip
 In de Wiki zullen we ook guides plaatsen met uitleg hoe bepaalde functies kunnen worden ingezet voor de dagelijkse werking van CallPro.
 
 ## Belopdracht manipulaties
-* Heractiveren van belopdrachten die zijn weggeboekt als **Te veel belpogingen**
+* [Heractiveren van belopdrachten die zijn weggeboekt als Te veel belpogingen](Heractiveren-van-belopdrachten-die-zijn-weggeboekt-als-Te-veel-belpogingen)
+
 
